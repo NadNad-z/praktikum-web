@@ -1,0 +1,36 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: rgb(232, 211, 227);
+    margin: 0;
+    padding: 0;
+}
+
+.profil-container {
+    max-width: 600px;
+    margin: 50px auto;
+    background-color: #f1f1f1;
+    border: 2px solid rgb(111, 134, 170);
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.profil-container h1 {
+    color: #8073a3;
+    margin-bottom: 20px;
+    font-size: 40px;
+}
+
+.foto-profil {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 3px solid #bba7c5;
+    margin-bottom: 15px;
+}
+
+.profil-container p {
+    font-size: 20px;
+    margin: 8px 0;
+}
